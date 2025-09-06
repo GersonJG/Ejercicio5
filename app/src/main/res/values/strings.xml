@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Ejercicio5</string>
+    <string-array name="sexo_array">
+        <item>Masculino</item>
+        <item>Femenino</item>
+        <item>Otro</item>
+    </string-array>
+</resources>
